@@ -3,14 +3,16 @@
 > [!IMPORTANT]
 > **Program status: NOT YET LIVE.** This program launches pending founder sign-off. Until this banner is removed, reports are welcome but rewards are not yet being confirmed or paid out. Watch this repo for the launch.
 
-Catch [ParlayAPI](https://parlay-api.com) serving a wrong line, earn free API credits.
+If a [ParlayAPI](https://parlay-api.com) price looks wrong, record the fixture, bookmaker, market and the UTC times of both observations.
+
+Use [private support](https://parlay-api.com/support) for an account-specific report, a private request ID, or evidence you cannot share publicly. If you already have a ticket, reply in its email thread with the ticket number. Remove credentials and account information from any excerpt or screenshot.
 
 We publish our misses because bettors should not trust a data vendor who hides them. Every odds API has errors sometimes: mapping bugs, stale feeds, book quirks. The question is whether the vendor tells you. This repo is our answer: a public, permanent log of every confirmed data error we have served, who caught it, and what we did about it.
 
-## How it works
+## How the proposed bounty would work
 
 1. You spot a line in our API that does not match what the sportsbook's own app showed at the same timestamp.
-2. You file a [data error report](../../issues/new/choose) with a screenshot, the timestamp, and our API response.
+2. You file a [data error report](../../issues/new/choose) with a screenshot, the timestamps and a redacted response excerpt that you have permission to share publicly.
 3. We check it against our internal capture archive.
 4. If confirmed as the first report of a distinct issue, you earn **5,000 free API credits** (subject to founder confirmation and program continuation; credits only, no cash).
 5. The issue and its root cause go into the public [resolution log](RESOLUTIONS.md), fixed or not.
@@ -19,7 +21,7 @@ Full eligibility rules: [RULES.md](RULES.md). How we verify and pay out: [PROCES
 
 ## Why we do this
 
-ParlayAPI covers 30+ sportsbooks with live odds, player props, and historical data. Accuracy claims are cheap; every vendor makes them. Verifiable accuracy is not. We already publish open, reproducible latency and coverage comparisons in [odds-api-benchmarks](https://github.com/JacobiusMakes/odds-api-benchmarks). This bounty extends the same idea to correctness: instead of asking you to trust us, we pay you to prove us wrong.
+ParlayAPI covers 30+ sportsbooks with live odds, player props, and historical data. Accuracy claims are cheap; every vendor makes them. Verifiable accuracy is not. We already publish open, reproducible latency and coverage comparisons in [odds-api-benchmarks](https://github.com/JacobiusMakes/odds-api-benchmarks). The proposed bounty applies that method to a specific price discrepancy. The program banner above records its launch status.
 
 If the resolution log stays short, that tells you something. If it grows, you will see exactly what broke and how fast we fixed it. Either way you know more than a marketing page would tell you.
 

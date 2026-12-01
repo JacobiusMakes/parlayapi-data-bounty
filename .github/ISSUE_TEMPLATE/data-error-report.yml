@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        **Before filing:** read [RULES.md](https://github.com/JacobiusMakes/parlayapi-data-bounty/blob/main/RULES.md). All three evidence items (book screenshot, timestamps, API response) are required. Mask your API key everywhere. Note the program status banner in the README: rewards are pending founder sign-off until launch.
+        **Before filing:** read [RULES.md](https://github.com/JacobiusMakes/parlayapi-data-bounty/blob/main/RULES.md). All three evidence items (book screenshot, timestamps, API response) are required. This issue and its attachments are public. Share only evidence you have permission to publish. Remove account details, credentials and private identifiers from every excerpt and screenshot. Use [private Support](https://parlay-api.com/support) for account-specific evidence. Note the program status banner in the README: rewards are pending founder sign-off until launch.
   - type: dropdown
     id: category
     attributes:
@@ -70,10 +70,10 @@ body:
     id: api_evidence
     attributes:
       label: ParlayAPI request and response
-      description: The full request URL with your API key masked, plus the relevant portion of the JSON response including its timestamp fields.
+      description: Include the route, non-sensitive filters and a short redacted response excerpt with its timestamp fields. Omit authentication parameters and headers.
       render: text
       placeholder: |
-        GET https://parlay-api.com/v1/odds?sport=americanfootball_nfl&books=draftkings&apiKey=MASKED
+        GET /v1/sports/americanfootball_nfl/odds?bookmakers=draftkings&markets=spreads
         {"last_update": "...", "outcomes": [...]}
     validations:
       required: true

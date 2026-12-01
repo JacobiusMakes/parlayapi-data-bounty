@@ -1,5 +1,8 @@
 blank_issues_enabled: true
 contact_links:
+  - name: Private help with a data or account issue
+    url: https://parlay-api.com/support
+    about: Send a short redacted description to Support. For an existing ticket, reply to its email thread.
   - name: ParlayAPI docs
     url: https://parlay-api.com/docs
     about: API reference, book coverage, and documented refresh intervals.
