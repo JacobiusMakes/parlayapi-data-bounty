@@ -3,6 +3,8 @@
 > [!IMPORTANT]
 > **Program status: NOT YET LIVE.** This program launches pending founder sign-off. Until this banner is removed, reports are welcome but rewards are not yet being confirmed or paid out. Watch this repo for the launch.
 
+**ParlayAPI account:** Free 1,000 credits a month, no card. Starter is $5 a month for 20,000 credits ([all plans](https://parlay-api.com/pricing)).
+
 If a [ParlayAPI](https://parlay-api.com) price looks wrong, record the fixture, bookmaker, market and the UTC times of both observations.
 
 Use [private support](https://parlay-api.com/support) for an account-specific report, a private request ID, or evidence you cannot share publicly. If you already have a ticket, reply in its email thread with the ticket number. Remove credentials and account information from any excerpt or screenshot.
@@ -40,4 +42,4 @@ This program covers data accuracy only. If you find a security issue in ParlayAP
 
 ---
 
-Part of the [ParlayAPI](https://parlay-api.com) ecosystem: a real-time sports odds API with a free tier of 1,000 credits per month, no card required. Explore all the tools at [github.com/JacobiusMakes](https://github.com/JacobiusMakes).
+Part of the [ParlayAPI](https://parlay-api.com) ecosystem: a sports odds API with a free tier of 1,000 credits per month, no card required. Explore all the tools at [github.com/JacobiusMakes](https://github.com/JacobiusMakes).
